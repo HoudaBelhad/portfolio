@@ -1,99 +1,29 @@
-# Houda Belhad Portfolio
+# Houda Belhad - Portfolio
 
-A modern, animated personal portfolio built with Next.js, TypeScript, and Tailwind CSS.
+Bienvenue sur mon portfolio personnel.
 
-## Tech Stack
+Ce site presente mon parcours, mes experiences, mes projets, mes competences et mes moyens de contact dans une interface moderne et interactive.
 
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- EmailJS (server-side via Next.js API route)
+## Apercu
 
-## Features
+- Presentation personnelle
+- Experiences professionnelles
+- Projets techniques
+- Competences
+- Formation
+- Formulaire de contact
 
-- Responsive portfolio UI
-- Light and dark theme toggle
-- EN/FR language switch
-- Animated sections (Hero, About, Experience, Projects, Skills, Education, Contact)
-- Terminal command palette with section navigation
-- Contact form with secure server-side EmailJS integration
+## Points forts
 
-## Screenshots
+- Design responsive (mobile et desktop)
+- Theme clair/sombre
+- Version bilingue (FR/EN)
+- Animations fluides
 
-### Profile Preview
-
-![Profile](public/1753778624036.jpeg)
-
-### Logo / Branding
+## Identite visuelle
 
 ![Logo](public/Gemini_Generated_Image_t8s0cqt8s0cqt8s0.png)
 
-## Project Structure
+## Contact
 
-- `app/` - Next.js app router pages, layout, API route
-- `components/` - UI sections and reusable components
-- `app/api/contact/route.ts` - Contact form backend endpoint
-- `public/` - Static assets (images, CV, favicon)
-
-## Getting Started
-
-### 1) Install dependencies
-
-```bash
-npm install
-```
-
-### 2) Configure environment variables
-
-Create `.env.local` in the project root:
-
-```env
-EMAILJS_SERVICE_ID=service_xxxxxxx
-EMAILJS_TEMPLATE_ID=template_xxxxxxx
-EMAILJS_PUBLIC_KEY=xxxxxxxxxxxxxxxx
-EMAILJS_PRIVATE_KEY=xxxxxxxxxxxxxxxx
-CONTACT_TO_EMAIL=your-email@example.com
-```
-
-You can copy from `.env.example`.
-
-### 3) Run development server
-
-```bash
-npm run dev
-```
-
-Open http://localhost:3000
-
-### 4) Production build
-
-```bash
-npm run build
-npm start
-```
-
-## Contact Form Notes
-
-- The form submits to `POST /api/contact`.
-- Credentials stay server-side (`EMAILJS_PRIVATE_KEY` is never exposed to the client).
-- Keep `.env.local` private and never commit it.
-
-## Deployment
-
-Recommended: Vercel (free tier)
-
-1. Push this repo to GitHub.
-2. Import the project in Vercel.
-3. Add the same environment variables in Vercel Project Settings.
-4. Deploy.
-
-Optional free domain options:
-
-- Use default `*.vercel.app`
-- Or attach a free subdomain provider (for example DuckDNS)
-
-## License
-
-This project is for personal portfolio use.
+Pour collaborer ou echanger, vous pouvez me contacter directement depuis la section Contact du site.
